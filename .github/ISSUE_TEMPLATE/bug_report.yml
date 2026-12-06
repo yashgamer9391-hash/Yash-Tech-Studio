@@ -1,0 +1,81 @@
+name: Bug Report
+description: Report a crash, build failure, or unexpected behavior in Yash Tech Studio
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Yash Tech Studio** (`com.yashtechandtricks.yashtechstudio`).
+        Please verify you are running the latest official APK from [GitHub Releases](https://github.com/<GITHUB_USERNAME>/<REPO_NAME>/releases/latest) before submitting.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Yash Tech Studio Version
+      description: Found in Settings → About (e.g., 1.0.0 (1))
+      placeholder: "1.0.0 (Version Code 1)"
+    validations:
+      required: true
+
+  - type: input
+    id: device_os
+    attributes:
+      label: Device Model & Android Version
+      description: Android 7.0 (API 24) to Android 16 (API 36)
+      placeholder: "e.g., Pixel 8 · Android 15 (API 35)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected Module
+      options:
+        - YTS Build Core / Forge SDK
+        - Forge AI Builder / AutoPatch
+        - Code Editor / DualPane / SmartFill
+        - Importers (Maven Central / ZIP / Photo Picker / Asset)
+        - Developer Tools (ShellCore / DevStream / VaultKeys / PackInspect / SnapBits)
+        - APK Vault / Package Installer
+        - SecurityGuard / Pre-Build Security Gate
+        - Google Sign-In / Cloud Firestore Sync / Notifications
+        - Official Website / Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open project...
+        2. Tap Build / Forge AI...
+        3. Observe error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: DevStream / YTS Build Core Logs (Optional)
+      description: IMPORTANT — Remove any personal AI API keys, keystore passwords, or private tokens before pasting!
+      render: text
+
+  - type: checkboxes
+    id: safety_confirm
+    attributes:
+      label: Pre-Submission Verification
+      options:
+        - label: I downloaded Yash Tech Studio from official GitHub Releases (`releases/latest`)
+          required: true
+        - label: I removed all personal API keys, passwords, and private credentials from any pasted logs
+          required: true

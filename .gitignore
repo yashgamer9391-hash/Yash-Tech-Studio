@@ -1,0 +1,69 @@
+# ==============================================================================
+# Yash Tech Studio — Repository .gitignore
+# Prevents accidental commits of APKs, signing keystores, secrets, and caches.
+# ==============================================================================
+
+# --- Compiled Android Binaries (Host ONLY in GitHub Releases, never in git) ---
+*.apk
+*.ap_
+*.aab
+*.dex
+*.jar
+*.aar
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Signing Keystores & Certificates (CRITICAL: NEVER COMMIT PRIVATE KEYS) ---
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+
+# --- Secrets, Environment Variables & Private Firebase Configs ---
+.env
+.env.*
+!.env.example
+local.properties
+secrets.properties
+# Uncomment the line below if your repository is public and you want to keep
+# Firebase project config private from automated scrapers:
+# app/google-services.json
+# google-services.json
+firebase-debug.log
+firestore-debug.log
+
+# --- Android Studio / Gradle / Build Caches ---
+.gradle/
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/vcs.xml
+
+# --- Kotlin / Java / Native ---
+*.class
+*.hprof
+hs_err_pid*
+
+# --- Web / GitHub Pages Tooling (if running local preview/node tools) ---
+node_modules/
+dist/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# --- OS & Editor Artifacts ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~

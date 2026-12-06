@@ -1,0 +1,46 @@
+name: Feature Request
+description: Suggest a new IDE capability, Forge SDK package, or workflow improvement for Yash Tech Studio
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a feature or improvement for **Yash Tech Studio** by **Yash Tech And Tricks**.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Area
+      options:
+        - Forge SDK Package / API Stub
+        - YTS Build Core (Java / Kotlin / Compose / Web-Hybrid)
+        - Forge AI Builder / AutoPatch / Provider Support
+        - Code Editor / Source Tree / Manifest Manager
+        - Developer Tools (ShellCore / VaultKeys / PackInspect / SnapBits)
+        - SecurityGuard / Pre-Build Security Gate
+        - UI / UX / Accessibility
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Developer Workflow Need
+      description: What are you trying to build or solve inside Yash Tech Studio?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how you envision this feature working inside the IDE.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered (Optional)
+      description: Have you tried a workaround using SnapBits, Maven Central JARs, or ShellCore?

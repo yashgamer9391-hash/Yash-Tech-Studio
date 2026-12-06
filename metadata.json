@@ -1,0 +1,8 @@
+{
+  "name": "Yash Tech Studio — Repository & Release Suite",
+  "description": "Official GitHub repository package, GitHub Pages website, SEO schema, security documentation, and release playbook for Yash Tech Studio (v1.0.0) by Yash Tech And Tricks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

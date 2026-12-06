@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/icon.png" alt="Yash Tech Studio App Icon" width="104" height="104" />
+<img src="docs/assets/app-icon.png" alt="Yash Tech Studio App Icon" width="104" height="104" />
 
 # Yash Tech Studio
 
